@@ -28,7 +28,7 @@ $$ \textcolor{#90BD7B}{\text{iwec/dni north italy cosplayers and respectfully do
 
 <p align="center">
   <a href="https://germanbier.straw.page/">Strawpage</a> •
-  <a href="https://finnishwife.atabook.org/">Atabook</a>
+  <a href="https://italianwife.atabook.org/">Atabook</a>
 </p>
 
 <div align="center">
