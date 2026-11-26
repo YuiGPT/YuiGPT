@@ -1,6 +1,7 @@
-<p align="center">
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=PT+Sans&duration=1000&pause=1000&color=697844&center=true&width=435&lines=So%2C+baby%2C+I+talk%2C+I+talk;I+talk+to+you;In+the+night%2C+in+your+dream;of+love+so+true;I+talk%2C+I+talk%2C+I+talk+to+you;In+the+night%2C+in+your+dream+;of+love+so+true" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=PT+Sans&duration=2500&pause=1000&color=6E9221&center=true&vCenter=true&multiline=true&width=650&height=250&lines=Though+I+know+I'll+never+lose+affection;For+people+and+things+that+went+before;I+know+I'll+often+stop+and+think+about+them;In+my+life%2C+I+love+you+more!" alt="Typing SVG" />
+
   </a>
 </p>
 
