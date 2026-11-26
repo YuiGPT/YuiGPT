@@ -1,6 +1,4 @@
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=PT+Sans&duration=2500&pause=1000&color=6E9221&center=true&vCenter=true&multiline=true&width=650&height=250&lines=Though+I+know+I'll+never+lose+affection;For+people+and+things+that+went+before;I+know+I'll+often+stop+and+think+about+them;In+my+life%2C+I+love+you+more!" alt="Typing SVG" />
+
 <div style="text-align: center;">
   <img src="https://github.com/user-attachments/assets/a85c1299-6067-4aaf-b28f-0c4ff7bdba3c" alt="Centered Image">
 </div>
