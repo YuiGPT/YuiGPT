@@ -12,7 +12,7 @@
 </div>
 
 $$ \textcolor{#697A5D}{\text{✚᭪݁   .   hallo im ludwig, you can also call me by yuan      。    he / him        ཀ}} $$
-$$ \textcolor{#7A8F6D}{\text{𓈒   𓏼      10/20      。    minor        ﹒♡}} $$
+$$ \textcolor{#7A8F6D}{\text{𓈒   𓏼      10/20      。    14 . minor        ﹒♡}} $$
 $$ \textcolor{#7A8F6D}{\text{.　⟢　DNI DARKSHIPPERS/PROSHIPPERS, HOMOPHOBES/TRANSPHOBES }} $$
 $$ \textcolor{#8BAB79}{\text{     AND BASIC DNI CRITERIA. check strawpage dni for full dni list.　　˘}} $$
 $$ \textcolor{#8BAB79}{\text{i block and hide freely . .}} $$
