@@ -8,18 +8,20 @@
 </div>
 
 <div align="center">
-  <img width="543px" height="184px" alt="https://64.media.tumblr.com/5e6dcc3d99d047f7457c4713e45a12de/e4eccd3b03350099-51/s2048x3072/73e1c3f00e1e2a2e70c28f5c9389716bfdca6d07.pnj" />
+  <img width="543px" height="184px" alt="image" src="https://github.com/user-attachments/assets/6c827094-fa48-4ed1-bb3c-fa1c05c4dc57" />
 </div>
 
-$$ \textcolor{#697A5D}{\text{✚᭪݁   .   hallo im ludwig, you can also call me by yuan      。    he / him        ཀ}} $$
-$$ \textcolor{#7A8F6D}{\text{𓈒   𓏼      10/20      。    14 . minor        ﹒♡}} $$
-$$ \textcolor{#7A8F6D}{\text{.　⟢　DNI DARKSHIPPERS/PROSHIPPERS, HOMOPHOBES/TRANSPHOBES }} $$
-$$ \textcolor{#8BAB79}{\text{     AND BASIC DNI CRITERIA. check strawpage dni for full dni list.　　˘}} $$
-$$ \textcolor{#8BAB79}{\text{i block and hide freely . .}} $$
+$$ \textcolor{#C8C9B5}{\text{✚᭪݁   .   hallo im ludwig, you can also call me by yuan      。    he / him        ཀ}} $$
+$$ \textcolor{#949481}{\text{𓈒   𓏼      10/20      。    14 . minor        ﹒♡}} $$
+$$ \textcolor{#C8C9B5}{\text{.　⟢　DNI DARKSHIPPERS/PROSHIPPERS, HOMOPHOBES/TRANSPHOBES }} $$
+$$ \textcolor{#C8C9B5}{\text{     AND BASIC DNI CRITERIA. check strawpage dni for full dni list.　　˘}} $$
+$$ \textcolor{#949481}{\text{i block and hide freely . .}} $$
 
-<img width="1920px" height="123px" alt="tumblr_2af224123a0bc531cc160a9221fddeb1_78ea4468_2048" src="https://github.com/user-attachments/assets/226a26ac-0a0e-4742-a7e9-c4385b1d4c83" />
+<div align="center">
+   <img width="900px" height="50px" alt="image" src="https://github.com/user-attachments/assets/eb1bbacd-3b49-4fd4-bb53-b258ddbbe0d3" />
+</div>
 
-$$ \textcolor{#90BD7B}{\text{iwec/dni north italy cosplayers and respectfully do not rp ships with me UNLESS bf}} $$
+$$ \textcolor{#949481}{\text{iwec/dni north italy cosplayers and respectfully do not rp ships with me UNLESS bf}} $$
 
 <p align="center">
   <a href="https://germanbier.straw.page/">Strawpage</a> •
@@ -27,6 +29,7 @@ $$ \textcolor{#90BD7B}{\text{iwec/dni north italy cosplayers and respectfully do
 </p>
 
 <div align="center">
-  <img width="200px" height="200px" alt="tumblr_ad66c8b2e17b7c1eeae2d948818c6d27_fd886cb9_500" src="https://github.com/user-attachments/assets/850d3ddd-094d-4258-a856-a8bc5bdf1af1" />
+  <img width="134px" height="252px" alt="image" src="https://github.com/user-attachments/assets/9eccfaf4-526c-479a-9fbe-fac34cb983ab" />
 </div>
+
 
