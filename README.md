@@ -22,7 +22,7 @@ $$ \textcolor{#949481}{\text{i block and hide freely . .}} $$
 </div>
 
 $$ \textcolor{#949481}{\text{iwec/dni north italy cosplayers and respectfully do not rp ships with me UNLESS bf}} $$
-$$ \textcolor{#949481}{\text{germany fict/kin doubles can int } $$
+$$ \textcolor{#949481}{\text{germany fict/kin doubles can int}} $$
 
 <p align="center">
   <a href="https://germanbier.straw.page/">Strawpage</a> •
